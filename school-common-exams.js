@@ -22,7 +22,25 @@
     {title:'Ortaöğretim – Coğrafya (9, 10 ve 11. sınıflar)', start:'2026-11-10', detail:'1. dönem 1. okul geneli ortak yazılı sınavı.'},
     {title:'Ortaöğretim – Türk Dili ve Edebiyatı (9 ve 11. sınıflar)', start:'2026-11-11', detail:'1. dönem 1. okul geneli ortak yazılı sınavı. 10. sınıf Türk Dili ve Edebiyatı sınavı ülke geneli ortak yazılı kapsamında 12 Kasım 2026 tarihinde yapılacaktır.'},
     {title:'Ortaöğretim – Din Kültürü ve Ahlak Bilgisi (9, 10 ve 11. sınıflar)', start:'2026-11-11', detail:'1. dönem 1. okul geneli ortak yazılı sınavı.'},
-    {title:'Ortaöğretim – İngilizce (9, 10 ve 11. sınıflar)', start:'2026-11-13', detail:'1. dönem 1. okul geneli ortak yazılı sınavı.'}
+    {title:'Ortaöğretim – İngilizce (9, 10 ve 11. sınıflar)', start:'2026-11-13', detail:'1. dönem 1. okul geneli ortak yazılı sınavı.'},
+
+    // 1. dönem 2. okul geneli ortak yazılı sınavları (Ocak 2027)
+    {"title":"Ortaokul – Matematik (5, 6 ve 7. sınıflar)","start":"2027-01-04","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaokul – Din Kültürü ve Ahlak Bilgisi (5, 6 ve 7. sınıflar)","start":"2027-01-06","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaokul – Fen Bilimleri (5, 6 ve 7. sınıflar)","start":"2027-01-07","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaokul – Türkçe (5 ve 6. sınıflar)","start":"2027-01-08","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 7. sınıf Türkçe sınavı ülke geneli ortak yazılı kapsamında 5 Ocak 2027 tarihinde yapılacaktır."},
+    {"title":"Ortaokul – İngilizce (5 ve 6. sınıflar)","start":"2027-01-11","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 7. sınıf İngilizce sınavı OYSS kapsamında yapılmayacaktır."},
+    {"title":"Ortaokul – Sosyal Bilgiler (5, 6 ve 7. sınıflar)","start":"2027-01-12","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Fizik (9, 10 ve 11. sınıflar)","start":"2027-01-04","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Felsefe (9, 10 ve 11. sınıflar)","start":"2027-01-04","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Biyoloji (9, 10 ve 11. sınıflar)","start":"2027-01-05","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Tarih (9, 10 ve 11. sınıflar)","start":"2027-01-05","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Kimya (9, 10 ve 11. sınıflar)","start":"2027-01-07","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Coğrafya (9, 10 ve 11. sınıflar)","start":"2027-01-07","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Din Kültürü ve Ahlak Bilgisi (9, 10 ve 11. sınıflar)","start":"2027-01-08","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – Türk Dili ve Edebiyatı (9, 10 ve 11. sınıflar)","start":"2027-01-08","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
+    {"title":"Ortaöğretim – İngilizce (9 ve 10. sınıflar)","start":"2027-01-11","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 11. sınıf İngilizce sınavı OYSS kapsamında yapılmayacaktır."},
+    {"title":"Ortaöğretim – Matematik (10 ve 11. sınıflar)","start":"2027-01-12","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 9. sınıf Matematik sınavı ülke geneli ortak yazılı kapsamında 6 Ocak 2027 tarihinde yapılacaktır."}
   ];
 
   try {
