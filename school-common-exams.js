@@ -40,7 +40,8 @@
     {"title":"Ortaöğretim – Din Kültürü ve Ahlak Bilgisi (9, 10 ve 11. sınıflar)","start":"2027-01-08","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
     {"title":"Ortaöğretim – Türk Dili ve Edebiyatı (9, 10 ve 11. sınıflar)","start":"2027-01-08","detail":"1. dönem 2. okul geneli ortak yazılı sınavı."},
     {"title":"Ortaöğretim – İngilizce (9 ve 10. sınıflar)","start":"2027-01-11","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 11. sınıf İngilizce sınavı OYSS kapsamında yapılmayacaktır."},
-    {"title":"Ortaöğretim – Matematik (10 ve 11. sınıflar)","start":"2027-01-12","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 9. sınıf Matematik sınavı ülke geneli ortak yazılı kapsamında 6 Ocak 2027 tarihinde yapılacaktır."}
+    {"title":"Ortaöğretim – Matematik (10 ve 11. sınıflar)","start":"2027-01-12","detail":"1. dönem 2. okul geneli ortak yazılı sınavı. 9. sınıf Matematik sınavı ülke geneli ortak yazılı kapsamında 6 Ocak 2027 tarihinde yapılacaktır."},
+    {"title":"OYSS – Mazeret sınavları","start":"2027-01-11","end":"2027-01-19","detail":"1. dönem 2. okul geneli ortak yazılı sınavlarının mazeret sınavları, okul müdürlüklerinin planlaması doğrultusunda uygulanacaktır."}
   ];
 
   try {
@@ -54,7 +55,7 @@
         if (EVENTS[i].category === CATEGORY && removedTitles.has(EVENTS[i].title)) EVENTS.splice(i, 1);
       }
       EXAMS.forEach(item => {
-        const ev = { ...item, end:item.start, category:CATEGORY };
+        const ev = { ...item, end:item.end || item.start, category:CATEGORY };
         const exists = EVENTS.some(x => x.category === CATEGORY && x.title === ev.title && x.start === ev.start);
         if (!exists) EVENTS.push(ev);
       });
