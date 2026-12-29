@@ -1,7 +1,7 @@
-const CACHE='is-takvimi-v53';
+const CACHE='is-takvimi-v54';
 const ASSETS=[
   './','./index.html','./manifest.json','./app-icon.svg','./icon-192.png','./icon-512.png',
-  './swipe.js','./intro.js','./app-pages.js','./calendar-tools.js','./admin-categories.js','./side-menu.js','./admin-fix.js','./day-selection.js','./compact-days.js','./day-add-event.js','./local-event-management.js','./school-common-exams.js','./classroom-assessment-courses.js','./month-year-picker.js','./pull-to-refresh.js','./ksdt-menu.js','./header-brand.js','./header-title.js','./ksdt-terms.js','./ksdt-period1-v4.js','./calendar-views.js','./week-compact.js','./news-panel.js','./news-filter-fix.js','./news-image-match-fix.js','./announcements-panel.js','./event-time-agenda.js',
+  './swipe.js','./intro.js','./intro.js?v=54','./app-pages.js','./calendar-tools.js','./admin-categories.js','./side-menu.js','./admin-fix.js','./day-selection.js','./compact-days.js','./day-add-event.js','./local-event-management.js','./school-common-exams.js','./classroom-assessment-courses.js','./month-year-picker.js','./pull-to-refresh.js','./ksdt-menu.js','./header-brand.js','./header-title.js','./ksdt-terms.js','./ksdt-period1-v4.js','./calendar-views.js','./week-compact.js','./news-panel.js','./news-filter-fix.js','./news-image-match-fix.js','./announcements-panel.js','./event-time-agenda.js',
   './logo-part1.txt','./logo-part2.txt','./logo-part3.txt','./logo-part4.txt',
   './logo-part5a.txt','./logo-part5b.txt','./logo-part5c.txt','./logo-part5d.txt'
 ];
@@ -14,7 +14,7 @@ self.addEventListener('install',e=>{
 self.addEventListener('activate',e=>{
   e.waitUntil(
     caches.keys()
-      .then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))
+      .then(keys=>Promise.all(keys.filter(k=>k.startsWith('is-takvimi-')&&k!==CACHE).map(k=>caches.delete(k))))
       .then(()=>self.clients.claim())
   );
 });
@@ -23,7 +23,7 @@ async function injectEnhancements(response){
   const html=await response.text();
   let enhanced=html;
   if(!enhanced.includes('swipe.js')) enhanced=enhanced.replace('</body>','<script src="./swipe.js"></script></body>');
-  if(!enhanced.includes('intro.js')) enhanced=enhanced.replace('</body>','<script src="./intro.js"></script></body>');
+  if(!enhanced.includes('intro.js')) enhanced=enhanced.replace('</body>','<script src="./intro.js?v=54"></script></body>');
   if(!enhanced.includes('app-pages.js')) enhanced=enhanced.replace('</body>','<script src="./app-pages.js"></script></body>');
   if(!enhanced.includes('calendar-tools.js')) enhanced=enhanced.replace('</body>','<script src="./calendar-tools.js"></script></body>');
   if(!enhanced.includes('admin-categories.js')) enhanced=enhanced.replace('</body>','<script src="./admin-categories.js"></script></body>');

@@ -1,4 +1,6 @@
 (() => {
+  // Embedded from Soru Takip: go directly to the calendar, not the intro.
+  if (window.self !== window.top || new URLSearchParams(window.location.search).get('from') === 'soru-takip') return;
   if (document.getElementById('splashScreen')) return;
 
   const style = document.createElement('style');
